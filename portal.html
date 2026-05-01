@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notebooks - School Portal</title>
+    <style>
+        /* General Reset & Background */
+        * { box-sizing: border-box; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; }
+        
+        body {
+            background-color: #fdf4f8;
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Sidebar Styling */
+        .sidebar {
+            width: 260px;
+            background-color:rgb(59, 18, 36);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            padding: 40px 0;
+            flex-shrink: 0;
+        }
+
+        .sidebar-logo {
+            width: 80px;
+            margin: 0 auto 40px auto;
+        }
+
+        .nav-item {
+            padding: 15px 30px;
+            color: #d1d1d1;
+            text-decoration: none;
+            font-size: 16px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .nav-item:hover, .nav-item.active {
+            background-color: rgb(99, 33, 62);
+            color: white;
+        }
+
+        .logout-btn {
+            margin-top: auto;
+            color: #ffffff;
+        }
+
+        .main-content {
+            flex-grow: 1;
+            padding: 40px;
+            overflow-y: auto;
+        }
+
+        .header-section {
+            margin-bottom: 30px;
+        }
+
+        .title-pill {
+            background-color: #ccba7ccb;
+            color: rgb(255, 255, 255);
+            display: inline-block;
+            padding: 10px 25px;
+            border: 2px solid #7e724acb;
+            border-radius: 12px;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+
+        .notebook-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .subject-card {
+            background: #f6b8cc;
+            border: 2px solid #da95a0;
+            border-radius: 30px;
+            padding: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+
+        .subject-card:hover { transform: translateY(-5px); }
+
+        .subject-name {
+            font-size: 22px;
+            font-weight: 600;
+            color: #250512;
+            margin-bottom: 15px;
+        }
+
+        .card-image-box {
+            background: #fff url(https://i.pinimg.com/736x/f7/d5/71/f7d571f70c3e75c63487b07f1ed6fb86.jpg) center/cover;  
+            height: 120px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            opacity: 0.8;
+        }
+
+        .class-info {
+            font-size: 13px;
+            color: #555;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <img src="https://static.wikia.nocookie.net/everafterhigh/images/2/23/Logo_-_Ever_After_High.png/revision/latest?cb=20221221154651" alt="Logo" class="sidebar-logo">
+        
+        <a href="#" class="nav-item">✧ Dashboard</a>
+        <a href="#" class="nav-item active"> ✧ Virtual Notebooks</a>
+        <a href="#" class="nav-item">✧ Tasks</a>
+        <a href="#" class="nav-item">✧ Profile</a>
+        <a href="#" class="nav-item logout-btn" onclick="handleLogout()">logout</a>
+    </div>
+
+    <div class="main-content">
+        <div class="header-section">
+            <div class="title-pill">YOUR NOTEBOOKS ⋆｡°✩ </div>
+            <p class="subtitle">✧ Choose your subject . . .</p>
+        </div>
+
+        <div class="notebook-grid">
+            <div class="subject-card">
+                <h2 class="subject-name">✧ SOCIAL STUDIES</h2>
+                <div class="card-image-box"></div>
+                <p class="class-info">9-RUBY 2025-2026</p>
+                <p class="teacher-name">(˵◝ ⩊  ◜˵マ</p>
+                <div class="card-progress-bar"></div>
+            </div>
+
+            <div class="subject-card">
+                <h2 class="subject-name">✧ ENGLISH</h2>
+                <div class="card-image-box"></div>
+                <p class="class-info">9-RUBY 2025-2026</p>
+                <p class="teacher-name">(˵◝ ⩊  ◜˵マ</p>
+                <div class="card-progress-bar"></div>
+            </div>
+
+            <div class="subject-card">
+                <h2 class="subject-name">✧ MATHEMATHICS</h2>
+                <div class="card-image-box"></div>
+                <p class="class-info">9-RUBY 2025-2026</p>
+                <p class="teacher-name">(˵◝ ⩊  ◜˵マ</p>
+                <div class="card-progress-bar"></div>
+            </div>
+
+            <div class="subject-card">
+                <h2 class="subject-name">✧ SCIENCE</h2>
+                <div class="card-image-box"></div>
+                <p class="class-info">9-RUBY 2025-2026</p>
+                <p class="teacher-name">(˵◝ ⩊  ◜˵マ</p>
+                <div class="card-progress-bar"></div>
+            </div>
+
+            <div class="subject-card">
+                <h2 class="subject-name">✧ FILIPINO</h2>
+                <div class="card-image-box"></div>
+                <p class="class-info">9-RUBY 2025-2026</p>
+                <p class="teacher-name">(˵◝ ⩊  ◜˵マ</p>
+                <div class="card-progress-bar"></div>
+            </div>
+
+            <div class="subject-card">
+                <h2 class="subject-name">✧ MUSIC & ARTS</h2>
+                <div class="card-image-box"></div>
+                <p class="class-info">9-RUBY 2025-2026</p>
+                <p class="teacher-name">(˵◝ ⩊  ◜˵マ</p>
+                <div class="card-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        function handleLogout() {
+            if(confirm("are you sure you want to logout?")) {
+                // Redirects back to your login page
+                window.location.href = "index.html";
+            }
+        }
+    </script>
+</body>
+</html>
